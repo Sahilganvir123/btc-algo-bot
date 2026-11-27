@@ -1,0 +1,8 @@
+Flask>=3.0,<4
+requests>=2.31,<3
+pandas>=2.1,<3
+pandas-ta>=0.3.14b0
+delta-rest-client
+pytz>=2024.1
+python-dotenv>=1.0,<2
+psycopg[binary]>=3.2,<4
