@@ -610,9 +610,8 @@ class TradingBot:
             return
         self.refresh_wallet()
         now=datetime.now(IST)
-        if not self.weekend_allowed(now) and not self.test_trade_active:
-            if self.active_product: self.square_off('WEEKEND_SQUARE_OFF')
-            return
+        if not self.weekend_allowed(now) and not self.test_trade_active and self.active_product:
+            self.square_off('WEEKEND_SQUARE_OFF')
         managing_test_trade=self.test_trade_active
         settings=db.get_settings()
         frame=self.candles(settings['timeframe'])
